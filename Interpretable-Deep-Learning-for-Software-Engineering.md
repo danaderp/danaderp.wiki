@@ -1,1 +1,3 @@
-This is a curated list of articles. 
+A curated list of articles about understanding Deep Learning Models. 
+
+# 
