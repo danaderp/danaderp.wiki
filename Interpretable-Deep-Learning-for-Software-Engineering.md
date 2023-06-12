@@ -7,7 +7,9 @@ A curated list of articles about understanding Deep Learning Models.
 
 # Interpretability & Explainability in SE
 * Explainable Automated Debugging via Large Language Model-driven Scientific Debugging (2023), Kang, et al., [[arXiv]](https://arxiv.org/pdf/2304.02195.pdf)
+* Toward Interpretable Graph Tensor Convolution Neural Network for Code Semantics Embedding (2023), Yang, et al., [[arXiv]](https://dl-acm-org.proxy.wm.edu/doi/abs/10.1145/3582574)
 * On the Reliability and Explainability of Automated Code Generation Approaches (2023), Liu, et al., [[arXiv]](https://arxiv.org/pdf/2302.09587.pdf)
+* Explainable AI for Pre-Trained Code Models: What Do They Learn? When They Do Not Work?, Mohammadkhani, et al., [[arXiv]](https://arxiv.org/pdf/2211.12821.pdf)
 
 # Surveys
 * A Survey on Neural Network Interpretability (2021), Zhang, et al., [[arXiv]](https://arxiv.org/pdf/2012.14261.pdf)
