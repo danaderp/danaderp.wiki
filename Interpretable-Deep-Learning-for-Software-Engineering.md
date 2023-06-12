@@ -2,12 +2,12 @@ A curated list of articles about understanding Deep Learning Models.
 
 # Fundamentals of Interpretability
 * Interpretable Machine Learning (2023), Christoph Molnar, [[book]](https://christophm.github.io/interpretable-ml-book/)
-
 * Towards A Rigorous Science of Interpretable Machine Learning (2017), Doshi-Velez & Kim, [[arXiv]](https://arxiv.org/abs/1702.08608)
 * “Why Should I Trust You?”: Explaining the Predictions of Any Classifier (2016), Ribeiro, et al., [[paper]](https://dl-acm-org.proxy.wm.edu/doi/10.1145/2939672.2939778)
 
-# Interpretability in SE
-*
+# Interpretability & Explainability in SE
+* Explainable Automated Debugging via Large Language Model-driven Scientific Debugging (2023), Kang, et al., [[arXiv]](https://arxiv.org/pdf/2304.02195.pdf)
+* On the Reliability and Explainability of Automated Code Generation Approaches (2023), Liu, et al., [[arXiv]](https://arxiv.org/pdf/2302.09587.pdf)
 
 # Surveys
 * A Survey on Neural Network Interpretability (2021), Zhang, et al., [[arXiv]](https://arxiv.org/pdf/2012.14261.pdf)
