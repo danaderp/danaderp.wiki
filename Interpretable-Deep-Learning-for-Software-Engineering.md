@@ -10,4 +10,7 @@ A curated list of articles about understanding Deep Learning Models.
 *
 
 # Surveys
-* ExplainableArtificialIntelligence(XAI): Concepts, Taxonomies, OpportunitiesandChallengestowardResponsibleAI (2019), Arrieta, et al., [[arXiv]](https://arxiv.org/pdf/1910.10045.pdf)
+* A Survey on Neural Network Interpretability (2021), Zhang, et al., [[arXiv]](https://arxiv.org/pdf/2012.14261.pdf)
+* Explainable Artificial Intelligence (XAI): Concepts, Taxonomies, OpportunitiesandChallengestowardResponsibleAI (2019), Arrieta, et al., [[arXiv]](https://arxiv.org/pdf/1910.10045.pdf)
+* A Survey of Methods for Explaining Black Box Models (2018), Guidotti, et al., [[paper]](https://dl-acm-org.proxy.wm.edu/doi/10.1145/3236009)
+* Explanation in Artificial Intelligence: InsightsfromtheSocialSciences (2018), Tim Miller, [[arXiv]](https://arxiv.org/pdf/1706.07269.pdf)
